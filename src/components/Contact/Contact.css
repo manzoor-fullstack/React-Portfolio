@@ -79,7 +79,7 @@
 }
 
 .contact_right textarea{
-    width: 650px;
+    width: 100%;
     border: none;
     padding: 25px;
     border-radius: 4px;
